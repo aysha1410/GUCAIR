@@ -1,0 +1,39 @@
+{
+  "assessments": [
+    {
+      "at": "2026-11-12T17:10:28.701Z",
+      "university": "Delta River University",
+      "overall": 50,
+      "level": "Developing",
+      "byPillar": [
+        {
+          "pillar": "Strategy",
+          "percent": 17
+        },
+        {
+          "pillar": "Curriculum",
+          "percent": 83
+        },
+        {
+          "pillar": "Infrastructure",
+          "percent": 17
+        },
+        {
+          "pillar": "Governance",
+          "percent": 83
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "at": "2026-11-12T17:13:04.040Z",
+      "university": "Delta River University",
+      "country": "Bangladesh",
+      "contact": "Rahim Uddin",
+      "email": "rahim@deltariver.edu",
+      "motivation": "We want to build AI skills for our graduates and learn from other members."
+    }
+  ],
+  "messages": []
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GUCAIR | Global University Consortium of AI Readiness</title>
+<meta name="description" content="A network of universities helping each other get ready for AI in teaching, research and governance.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#home">GUCAIR</a>
+  <nav aria-label="Main"><a href="#members">Members</a><a href="#assess">Assessment</a><a href="#resources">Resources</a><a href="#events">Events</a><a class="btn small" href="#join">Join</a></nav>
+</header>
+<main id="main">
+<section id="home" class="hero">
+  <div>
+    <h1>Is your university ready for AI?</h1>
+    <p class="lead">GUCAIR connects universities worldwide to measure AI readiness, share what works, and build skills across strategy, curriculum, infrastructure and governance.</p>
+    <p><a class="btn" href="#assess">Take the 3-minute assessment</a> <a class="btn ghost" href="#join">Apply for membership</a></p>
+  </div>
+  <figure class="gauge-wrap" aria-label="Readiness gauge">
+    <svg viewBox="0 0 220 130" class="gauge" role="img" aria-label="Readiness gauge showing the overall score">
+      <path d="M20 115 A90 90 0 0 1 200 115" class="g-track" pathLength="100"/>
+      <path id="gArc" d="M20 115 A90 90 0 0 1 200 115" class="g-fill" pathLength="100" stroke-dasharray="0 100"/>
+      <text id="gNum" x="110" y="100" text-anchor="middle" class="g-num">0</text>
+      <text id="gLvl" x="110" y="122" text-anchor="middle" class="g-lvl">Your score appears here</text>
+    </svg>
+    <figcaption>Four pillars, one score. Answer eight questions to fill the gauge.</figcaption>
+  </figure>
+</section>
+
+<section id="members" class="sec">
+  <h2>Member universities</h2>
+  <p class="muted">Sample members are shown for demonstration. Replace them in <code>server.js</code>.</p>
+  <div class="filters">
+    <label>Search<input id="mq" type="search" placeholder="Name, country or focus"></label>
+    <label>Region<select id="mr"><option value="">All regions</option><option>Americas</option><option>Europe</option><option>Africa</option><option>Asia-Pacific</option></select></label>
+  </div>
+  <div id="memberList" class="grid" aria-live="polite"></div>
+</section>
+
+<section id="assess" class="sec alt">
+  <h2>AI readiness assessment</h2>
+  <form id="quiz" class="quiz" novalidate>
+    <label>Your university (optional)<input name="university" maxlength="120"></label>
+    <div id="qs"></div>
+    <button class="btn" type="submit">See my readiness</button>
+    <p id="quizMsg" class="msg" role="alert"></p>
+  </form>
+  <div id="result" class="result" hidden></div>
+</section>
+
+<section id="resources" class="sec">
+  <h2>Resources</h2>
+  <div id="resList" class="grid"></div>
+</section>
+
+<section id="events" class="sec alt">
+  <h2>Upcoming events</h2>
+  <ul id="evList" class="events"></ul>
+</section>
+
+<section id="join" class="sec">
+  <h2>Join the consortium</h2>
+  <form id="joinForm" class="form" novalidate>
+    <label>University<input name="university" required maxlength="120"></label>
+    <label>Country<input name="country" required maxlength="60"></label>
+    <label>Contact person<input name="contact" required maxlength="80"></label>
+    <label>Email<input name="email" type="email" required maxlength="120"></label>
+    <label class="wide">Why do you want to join?<textarea name="motivation" rows="4" maxlength="800"></textarea></label>
+    <div class="wide"><button class="btn" type="submit">Send application</button><p class="msg" role="alert"></p></div>
+  </form>
+</section>
+
+<section id="contact" class="sec alt">
+  <h2>Contact us</h2>
+  <form id="contactForm" class="form" novalidate>
+    <label>Name<input name="name" required maxlength="80"></label>
+    <label>Email<input name="email" type="email" required maxlength="120"></label>
+    <label class="wide">Message<textarea name="message" rows="4" required maxlength="1000"></textarea></label>
+    <div class="wide"><button class="btn" type="submit">Send message</button><p class="msg" role="alert"></p></div>
+  </form>
+</section>
+
+<section id="admin" class="sec" hidden>
+  <h2>Admin</h2>
+  <form id="loginForm" class="form"><label>Password<input name="password" type="password" required></label><div><button class="btn" type="submit">Sign in</button><p class="msg" role="alert"></p></div></form>
+  <div id="adminData" hidden></div>
+</section>
+</main>
+<footer><p>GUCAIR, Global University Consortium of AI Readiness. <a href="#admin">Admin</a></p></footer>
+<script src="app.js"></script>
+</body>
+</html>
